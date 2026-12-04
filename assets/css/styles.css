@@ -170,8 +170,26 @@ main.container { padding-top: 100px; }
 /* ==================================================
    7. SOBRE O NEGRAM
    ================================================== */
-.about-section h2 { font-family: 'athletic', 'Oswald', sans-serif; font-size: 3rem; font-weight: 700; letter-spacing: 2px; }
-.about-section p { text-align: justify; margin-bottom: 25px; }
+.about-section h2 {
+  font-family: 'athletic', 'Oswald', sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-section .subtitle {
+  display: block;
+  max-width: 100%;
+  margin-bottom: 15px;
+  /* Se quiser alinhar o subtítulo à margem esquerda do carrossel em vez de centralizado, descomente a linha abaixo: */
+  /* text-align: left; */
+}
+
+.about-section p {
+  max-width: 100%;
+  text-align: justify;
+  margin-bottom: 25px;
+}
 
 /* ==================================================
    8. LINHAS DE PESQUISA
