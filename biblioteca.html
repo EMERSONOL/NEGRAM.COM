@@ -89,109 +89,371 @@
   <!-- ==================================================
        3. HERO - Seção de destaque com imagem e texto
      ================================================== -->
-<section class="hero round">
-  <img src="assets/img/Biblioteca.jpg" alt="Biblioteca"/>
-  <!-- O valor 0.3 deixa a cor mais transparente -->
-  <div class="overlay" style="background: rgba(108, 19, 5, 0.3);"></div>
-  <div class="content"><h2>Biblioteca</h2><p>Confira os materiais produzidos pelo núcleo.</p></div>
-</section>
-<main class="container">
-     
-  <section class="section">
-    <h3>Livros</h3>
-
-    <article class="book-entry">
-      <div class="book-cover">
-        <img src="assets/img/biblioteca/Capa/Miolo_Territorios Negros Patrimonio.jpg" alt="Capa do livro Territórios Negros">
-      </div>
-      <div class="book-details">
-        <h3>TERRITÓRIOS NEGROS: Patrimônio e Educação na Pequena África</h3>
-        <div class="book-actions">
-          <a href="assets/img/biblioteca/LIVROS EM PDF/Digital_Territorios-Negros-Patrimonio-e-Educacao-na-Pequena-Africa.pdf" class="btn ghost" download>BAIXAR</a><a href="#" class="btn ghost">SAIBA MAIS</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="book-entry">
-      <div class="book-cover">
-        <img src="assets/img/biblioteca/Capa/Diversidade, espaço e relações étnico-raciais - o negro na geografia do Brasil.jpg" alt="Capa do livro Diversidade, Espaço e Relações Étnico-Raciais - O Negro na Geografia do Brasil">
-      </div>
-      <div class="book-details">
-        <h3>Diversidade, Espaço e Relações Étnico-Raciais - O Negro na Geografia do Brasil</h3>
-        <div class="book-actions">
-          <a href="https://ebooks.grupoautentica.com.br/library/publication/diversidade-espaco-e-relacoes-etnico-raciais-o-negro-na-geografia-do-brasil" class="btn ghost" compra>COMPRE AGORA</a><a href="#" class="btn ghost">SAIBA MAIS</a>
-        </div>
-	    </div>
-    </article>
-
-    <article class="book-entry">
-      <div class="book-cover">
-        <img src="assets/img/biblioteca/Capa/Questões Urbanas e  Racismo.jpg" alt="Capa do livro Questões Urbanas e  Racismo">
-      </div>
-      
-      <div class="book-details">
-        <h3>Questões Urbanas e  Racismo</h3>
-        <div class="book-actions">
-          <a href="assets/img/biblioteca/LIVROS EM PDF/Questões Urbanas e  Racismo.pdf" class="btn ghost" download>BAIXAR</a><a href="#" class="btn ghost">SAIBA MAIS</a>
-        </div>
-      </div>
-    </article>
-    
-    <article class="book-entry">
-      <div class="book-cover">
-        <img src="assets/img/biblioteca/Capa/livro_pequena_africa.jpg" alt="Capa do livro Pequena África: lutas negras">
-      </div>
-      <div class="book-details">
-        <h3>Pequena África: lutas negras por memória contra o branqueamento do território no Centro do Rio de Janeiro</h3>
-        <p class="meta">| p. 206-218 | Renato Emerson dos Santos</p>
-        <div class="book-actions">
-          <a href="assets/img/biblioteca/LIVROS EM PDF/Digital_Territorios-Negros-Patrimonio-e-Educacao-na-Pequena-Africa.pdf" class="btn ghost">BAIXAR</a>
-          <a href="#" class="btn ghost">SAIBA MAIS</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="book-entry">
-      <div class="book-cover">
-        <img src="assets/img/biblioteca/Capa/Quem planeja o território.png" alt="Capa do livro Revisitando os repertórios espaciais">
-      </div>
-      <div class="book-details">
-        <h3>Revisitando os repertórios espaciais de ação na luta antirracismo: o caso da Pequena África no Rio de Janeiro.</h3>
-        <p class="meta">| p. 19-45 | Renato Emerson dos Santos</p>
-        <div class="book-actions">
-          <a href="#" class="btn ghost">BAIXAR</a>
-          <a href="#" class="btn ghost">SAIBA MAIS</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="book-entry">
-      <div class="book-cover">
-        <img src="assets/img/biblioteca/Capa/livro_cartografias_conflito.jpg" alt="Capa do livro Repertórios espaciais de ação na luta antirracismo">
-      </div>
-      <div class="book-details">
-        <h3>Repertórios espaciais de ação na luta antirracismo: o caso da Pequena África no Rio de Janeiro.</h3>
-        <p class="meta">| p. 12-27. | Renato Emerson dos Santos</p>
-        <div class="book-actions">
-          <a href="#" class="btn ghost">BAIXAR</a>
-          <a href="#" class="btn ghost">SAIBA MAIS</a>
-        </div>
-      </div>
-    </article>
+  <section class="hero round">
+    <img src="assets/img/Biblioteca.jpg" alt="Biblioteca"/>
+    <div class="overlay" style="background: rgba(108, 19, 5, 0.3);"></div>
+    <div class="content">
+      <h2>Biblioteca</h2>
+      <p>Confira os materiais produzidos pelo núcleo.</p>
+    </div>
   </section>
 
-  <section class="section">
-    <h3>Artigos</h3>
-    <p class="meta">Em breve.</p>
-  </section>
-  <section class="section">
-    <h3>Teses e Dissertações</h3>
-    <p class="meta">Em breve.</p>
-  </section>
-  <section class="section">
-    <h3>Revistas Científicas</h3>
-    <p class="meta">Em breve.</p>
-  </section>
+  <div class="biblioteca-container-minimo">
+    <!-- ==================================================
+         4. CARROSSEL DE LIVROS
+       ================================================== -->
+    <section class="news-section books-carousel-section">
+      <div class="news-header">
+        <h2>Livros</h2>
+        <div class="news-nav">
+          <button id="livros-prev-btn" aria-label="Anterior">&#10094;</button>
+          <button id="livros-next-btn" aria-label="Próximo">&#10095;</button>
+        </div>
+      </div>
+
+      <div class="books-carousel-wrapper">
+        <div class="swiper booksSwiper" data-sort-by-date="true">
+          <div class="swiper-wrapper">
+
+            <!-- Livro 1 -->
+            <article class="swiper-slide book-slide" data-date="2021-01-01">
+              <div class="book-slide-cover" onclick="openPopup('Livro1')">
+                <img src="assets/img/biblioteca/Capa/Miolo_Territorios Negros Patrimonio.jpg" alt="Capa do livro Territórios Negros">
+              </div>
+              <div class="book-slide-body">
+                <div class="book-slide-actions">
+                  <a href="assets/img/biblioteca/LIVROS EM PDF/Digital_Territorios-Negros-Patrimonio-e-Educacao-na-Pequena-Africa.pdf" class="btn" download>BAIXAR</a>
+                  <a href="#" class="btn ghost" onclick="openPopup('Livro1'); return false;">SAIBA MAIS</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Livro 2 -->
+            <article class="swiper-slide book-slide" data-date="2012-01-01">
+              <div class="book-slide-cover" onclick="openPopup('Livro2')">
+                <img src="assets/img/biblioteca/Capa/Diversidade, espaço e relações étnico-raciais - o negro na geografia do Brasil.jpg" alt="Capa do livro Diversidade, Espaço e Relações Étnico-Raciais - O Negro na Geografia do Brasil">
+              </div>
+              <div class="book-slide-body">
+                <div class="book-slide-actions">
+                  <a href="https://ebooks.grupoautentica.com.br/library/publication/diversidade-espaco-e-relacoes-etnico-raciais-o-negro-na-geografia-do-brasil" class="btn" target="_blank" rel="noopener noreferrer">COMPRAR</a>
+                  <a href="#" class="btn ghost" onclick="openPopup('Livro2'); return false;">SAIBA MAIS</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Livro 3 -->
+            <article class="swiper-slide book-slide" data-date="2012-01-02">
+              <div class="book-slide-cover" onclick="openPopup('Livro3')">
+                <img src="assets/img/biblioteca/Capa/Questões Urbanas e  Racismo.jpg" alt="Capa do livro Questões Urbanas e Racismo">
+              </div>
+              <div class="book-slide-body">
+                <div class="book-slide-actions">
+                  <a href="assets/img/biblioteca/LIVROS EM PDF/Questões Urbanas e  Racismo.pdf" class="btn" download>BAIXAR</a>
+                  <a href="#" class="btn ghost" onclick="openPopup('Livro3'); return false;">SAIBA MAIS</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Livro 4 -->
+            <article class="swiper-slide book-slide" data-date="2011-01-01">
+              <div class="book-slide-cover" onclick="openPopup('Livro4')">
+                <img src="assets/img/biblioteca/Capa/Movimentos sociais e geografia.jpeg" alt="Capa do livro Movimentos Sociais e Geografia: Sobre a(s) espacialidade(s) da ação social">
+              </div>
+              <div class="book-slide-body">
+                <div class="book-slide-actions">
+                  <a href="assets/img/biblioteca/LIVROS EM PDF/Digital_Territorios-Negros-Patrimonio-e-Educacao-na-Pequena-Africa.pdf" class="btn" download>BAIXAR</a>
+                  <a href="#" class="btn ghost" onclick="openPopup('Livro4'); return false;">SAIBA MAIS</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Livro 5 -->
+            <article class="swiper-slide book-slide" data-date="2020-01-01">
+              <div class="book-slide-cover" onclick="openPopup('Livro5')">
+                <img src="assets/img/biblioteca/Capa/Quem planeja o território.png" alt="Capa do livro Revisitando os repertórios espaciais">
+              </div>
+              <div class="book-slide-body">
+                <div class="book-slide-actions">
+                  <a href="#" class="btn">BAIXAR</a>
+                  <a href="#" class="btn ghost" onclick="openPopup('Livro5'); return false;">SAIBA MAIS</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Livro 6 -->
+            <article class="swiper-slide book-slide" data-date="2019-01-01">
+              <div class="book-slide-cover" onclick="openPopup('Livro6')">
+                <img src="assets/img/biblioteca/Capa/livro_cartografias_conflito.jpg" alt="Capa do livro Repertórios espaciais de ação na luta antirracismo">
+              </div>
+              <div class="book-slide-body">
+                <div class="book-slide-actions">
+                  <a href="#" class="btn">BAIXAR</a>
+                  <a href="#" class="btn ghost" onclick="openPopup('Livro6'); return false;">SAIBA MAIS</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Livro 7 -->
+            <article class="swiper-slide book-slide" data-date="2003-01-01">
+              <div class="book-slide-cover" onclick="openPopup('Livro7')">
+                <img src="assets/img/biblioteca/Capa/Ações Afirmativas.jpeg" alt="Capa do livro Ações Afirmativas">
+              </div>
+              <div class="book-slide-body">
+                <div class="book-slide-actions">
+                  <a href="#" class="btn">BAIXAR</a>
+                  <a href="#" class="btn ghost" onclick="openPopup('Livro7'); return false;">SAIBA MAIS</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         5. ARTIGOS / CAPÍTULOS (Modelo Projetos)
+       ================================================== -->
+    <section class="news-section">
+      <div class="news-header">
+        <h2>Artigos / Capítulos</h2>
+        <div class="news-nav">
+          <button id="artigos-prev-btn" aria-label="Anterior">&#10094;</button>
+          <button id="artigos-next-btn" aria-label="Próximo">&#10095;</button>
+        </div>
+      </div>
+
+      <div class="news-carousel-viewport" id="artigos-viewport">
+        <div class="news-carousel-container" data-sort-by-date="true">
+
+          <article class="news-card" data-date="2026-01-01" onclick="openPopup('Artigo1')">
+            <img src="assets/img/biblioteca/Capa/Artigos Capítulos.jpeg" alt="Capa do Artigo 1">
+            <div class="news-card-overlay">
+              <div class="news-card-content">
+                <span class="tag">SAIBA MAIS</span>
+                <span class="date">2026</span>
+                <h4>Título completo do Artigo ou Capítulo 1 para ser preenchido futuramente pelo núcleo</h4>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card" data-date="2025-01-01" onclick="openPopup('Artigo2')">
+            <img src="assets/img/biblioteca/Capa/Artigos Capítulos.jpeg" alt="Capa do Artigo 2">
+            <div class="news-card-overlay">
+              <div class="news-card-content">
+                <span class="tag">SAIBA MAIS</span>
+                <span class="date">2025</span>
+                <h4>Título completo do Artigo ou Capítulo 2 para ser preenchido futuramente pelo núcleo</h4>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card" data-date="2024-01-01" onclick="openPopup('Artigo3')">
+            <img src="assets/img/biblioteca/Capa/Artigos Capítulos.jpeg" alt="Capa do Artigo 3">
+            <div class="news-card-overlay">
+              <div class="news-card-content">
+                <span class="tag">SAIBA MAIS</span>
+                <span class="date">2024</span>
+                <h4>Título completo do Artigo ou Capítulo 3 para ser preenchido futuramente pelo núcleo</h4>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card" data-date="2023-01-01" onclick="openPopup('Artigo4')">
+            <img src="assets/img/biblioteca/Capa/Artigos Capítulos.jpeg" alt="Capa do Artigo 4">
+            <div class="news-card-overlay">
+              <div class="news-card-content">
+                <span class="tag">SAIBA MAIS</span>
+                <span class="date">2023</span>
+                <h4>Título completo do Artigo ou Capítulo 4 para ser preenchido futuramente pelo núcleo</h4>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card" data-date="2022-01-01" onclick="openPopup('Artigo5')">
+            <img src="assets/img/biblioteca/Capa/Artigos Capítulos.jpeg" alt="Capa do Artigo 5">
+            <div class="news-card-overlay">
+              <div class="news-card-content">
+                <span class="tag">SAIBA MAIS</span>
+                <span class="date">2022</span>
+                <h4>Título completo do Artigo ou Capítulo 5 para ser preenchido futuramente pelo núcleo</h4>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         6. TESES E DISSERTAÇÕES (Modelo Projetos)
+       ================================================== -->
+    <section class="news-section">
+      <div class="news-header">
+        <h2>Teses e Dissertações</h2>
+        <div class="news-nav">
+          <button id="teses-prev-btn" aria-label="Anterior">&#10094;</button>
+          <button id="teses-next-btn" aria-label="Próximo">&#10095;</button>
+        </div>
+      </div>
+
+      <div class="news-carousel-viewport" id="teses-viewport">
+        <div class="news-carousel-container" data-sort-by-date="true">
+
+          <article class="news-card" data-date="2026-01-01" onclick="openPopup('Tese1')">
+            <img src="assets/img/biblioteca/Capa/Teses e Dissertações.jpeg" alt="Capa da Tese/Dissertação 1">
+            <div class="news-card-overlay">
+              <div class="news-card-content">
+                <span class="tag">SAIBA MAIS</span>
+                <span class="date">2026</span>
+                <h4>Título completo da Tese ou Dissertação 1 para ser preenchido futuramente pelo núcleo</h4>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card" data-date="2025-01-01" onclick="openPopup('Tese2')">
+            <img src="assets/img/biblioteca/Capa/Teses e Dissertações.jpeg" alt="Capa da Tese/Dissertação 2">
+            <div class="news-card-overlay">
+              <div class="news-card-content">
+                <span class="tag">SAIBA MAIS</span>
+                <span class="date">2025</span>
+                <h4>Título completo da Tese ou Dissertação 2 para ser preenchido futuramente pelo núcleo</h4>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card" data-date="2024-01-01" onclick="openPopup('Tese3')">
+            <img src="assets/img/biblioteca/Capa/Teses e Dissertações.jpeg" alt="Capa da Tese/Dissertação 3">
+            <div class="news-card-overlay">
+              <div class="news-card-content">
+                <span class="tag">SAIBA MAIS</span>
+                <span class="date">2024</span>
+                <h4>Título completo da Tese ou Dissertação 3 para ser preenchido futuramente pelo núcleo</h4>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card" data-date="2023-01-01" onclick="openPopup('Tese4')">
+            <img src="assets/img/biblioteca/Capa/Teses e Dissertações.jpeg" alt="Capa da Tese/Dissertação 4">
+            <div class="news-card-overlay">
+              <div class="news-card-content">
+                <span class="tag">SAIBA MAIS</span>
+                <span class="date">2023</span>
+                <h4>Título completo da Tese ou Dissertação 4 para ser preenchido futuramente pelo núcleo</h4>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card" data-date="2022-01-01" onclick="openPopup('Tese5')">
+            <img src="assets/img/biblioteca/Capa/Teses e Dissertações.jpeg" alt="Capa da Tese/Dissertação 5">
+            <div class="news-card-overlay">
+              <div class="news-card-content">
+                <span class="tag">SAIBA MAIS</span>
+                <span class="date">2022</span>
+                <h4>Título completo da Tese ou Dissertação 5 para ser preenchido futuramente pelo núcleo</h4>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         7. REVISTAS CIENTÍFICAS (Modelo Projetos)
+       ================================================== -->
+    <section class="news-section">
+      <div class="news-header">
+        <h2>Revistas Científicas</h2>
+        <div class="news-nav">
+          <button id="revistas-prev-btn" aria-label="Anterior">&#10094;</button>
+          <button id="revistas-next-btn" aria-label="Próximo">&#10095;</button>
+        </div>
+      </div>
+
+      <div class="news-carousel-viewport" id="revistas-viewport">
+        <div class="news-carousel-container" data-sort-by-date="true">
+
+          <article class="news-card" data-date="2026-01-01" onclick="openPopup('Revista1')">
+            <img src="assets/img/biblioteca/Capa/Revistas Científicas.jpeg" alt="Capa da Revista 1">
+            <div class="news-card-overlay">
+              <div class="news-card-content">
+                <span class="tag">SAIBA MAIS</span>
+                <span class="date">2026</span>
+                <h4>Título completo da Revista Científica 1 para ser preenchido futuramente pelo núcleo</h4>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card" data-date="2025-01-01" onclick="openPopup('Revista2')">
+            <img src="assets/img/biblioteca/Capa/Revistas Científicas.jpeg" alt="Capa da Revista 2">
+            <div class="news-card-overlay">
+              <div class="news-card-content">
+                <span class="tag">SAIBA MAIS</span>
+                <span class="date">2025</span>
+                <h4>Título completo da Revista Científica 2 para ser preenchido futuramente pelo núcleo</h4>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card" data-date="2024-01-01" onclick="openPopup('Revista3')">
+            <img src="assets/img/biblioteca/Capa/Revistas Científicas.jpeg" alt="Capa da Revista 3">
+            <div class="news-card-overlay">
+              <div class="news-card-content">
+                <span class="tag">SAIBA MAIS</span>
+                <span class="date">2024</span>
+                <h4>Título completo da Revista Científica 3 para ser preenchido futuramente pelo núcleo</h4>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card" data-date="2023-01-01" onclick="openPopup('Revista4')">
+            <img src="assets/img/biblioteca/Capa/Revistas Científicas.jpeg" alt="Capa da Revista 4">
+            <div class="news-card-overlay">
+              <div class="news-card-content">
+                <span class="tag">SAIBA MAIS</span>
+                <span class="date">2023</span>
+                <h4>Título completo da Revista Científica 4 para ser preenchido futuramente pelo núcleo</h4>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card" data-date="2022-01-01" onclick="openPopup('Revista5')">
+            <img src="assets/img/biblioteca/Capa/Revistas Científicas.jpeg" alt="Capa da Revista 5">
+            <div class="news-card-overlay">
+              <div class="news-card-content">
+                <span class="tag">SAIBA MAIS</span>
+                <span class="date">2022</span>
+                <h4>Título completo da Revista Científica 5 para ser preenchido futuramente pelo núcleo</h4>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- ==================================================
+       POPUP DE INFORMAÇÕES DO LIVRO
+     ================================================== -->
+  <div id="myPopup" aria-hidden="true">
+    <div class="popup-content">
+      <h2 id="popup-title">Título do Livro</h2>
+      <div class="popup-body">
+        <div class="popup-left">
+          <img id="popup-image" src="" alt="Capa do livro">
+        </div>
+        <div class="popup-right">
+          <p id="popup-description"></p>
+        </div>
+      </div>
+      <div class="popup-footer">
+        <button type="button" class="popup-btn" onclick="closePopup()">Fechar</button>
+      </div>
+    </div>
+  </div>
 
 </main>
 
