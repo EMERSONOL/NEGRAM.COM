@@ -119,6 +119,8 @@ setInterval(() => { mudarHeroSlide(1); }, 6000);
 // ===== INICIALIZAÇÃO DOS CARROSSÉIS =====
 // =======================================================
 // Inicializa o carrossel de Projetos
+
+
 initCustomCarousel('projects-viewport', 'projects-prev-btn', 'projects-next-btn');
 
 // Inicializa o carrossel de Eixos
@@ -137,6 +139,23 @@ initCustomCarousel('quilombo-viewport', 'quilombo-prev', 'quilombo-next');
 initCustomCarousel('territorios-viewport', 'territorios-prev', 'territorios-next');
 initCustomCarousel('eiplan-viewport', 'eiplan-prev', 'eiplan-next');
 initCustomCarousel('destaqueseventos-viewport', 'destaqueseventos-prev', 'destaqueseventos-next');
+
+// Ordena os cards da Biblioteca por data (mais recente -> mais antigo)
+document.querySelectorAll('.news-carousel-container[data-sort-by-date="true"]').forEach((container) => {
+  const cards = Array.from(container.querySelectorAll('.news-card'));
+  cards.sort((a, b) => {
+    const dateA = a.dataset.date || '0000-00-00';
+    const dateB = b.dataset.date || '0000-00-00';
+    return dateB.localeCompare(dateA);
+  });
+  cards.forEach((card) => container.appendChild(card));
+});
+
+// Inicializa os carrosséis da Biblioteca (modelo Projetos)
+initCustomCarousel('artigos-viewport', 'artigos-prev-btn', 'artigos-next-btn');
+initCustomCarousel('teses-viewport', 'teses-prev-btn', 'teses-next-btn');
+initCustomCarousel('revistas-viewport', 'revistas-prev-btn', 'revistas-next-btn');
+initCustomCarousel('livros-viewport', 'livros-prev-btn', 'livros-next-btn');
 
 // =======================================================
 // ===== CÓDIGO DO CARROSSEL DE STORIES (INSTAGRAM STYLE) =====
@@ -162,6 +181,38 @@ const storiesSwiper = new Swiper(".storiesSwiper", {
     // Foi removida a função que pausava os vídeos. 
     // Agora todos executarão ao mesmo tempo em loop!
 });
+
+// =======================================================
+// ===== CARROSSEL DE LIVROS (BOTÕES NO TOPO + 5 ITENS) ==
+// =======================================================
+const booksSwiperEl = document.querySelector(".booksSwiper");
+if (booksSwiperEl) {
+    const wrapper = booksSwiperEl.querySelector(".swiper-wrapper");
+    if (wrapper && booksSwiperEl.dataset.sortByDate === "true") {
+        const slides = Array.from(wrapper.querySelectorAll(".book-slide"));
+        slides.sort((a, b) => (b.dataset.date || "0000-00-00").localeCompare(a.dataset.date || "0000-00-00"));
+        slides.forEach((slide) => wrapper.appendChild(slide));
+    }
+
+    new Swiper(booksSwiperEl, {
+        grabCursor: true,
+        loop: true,
+        spaceBetween: 16,
+        slidesPerView: 1,
+        navigation: {
+            prevEl: "#livros-prev-btn",
+            nextEl: "#livros-next-btn"
+        },
+        breakpoints: {
+            540: { slidesPerView: 2 },
+            768: { slidesPerView: 3 },
+            960: { slidesPerView: 4 },
+            1180: { slidesPerView: 5 }
+        }
+    });
+}
+
+
 
 // =======================================================
 // ===== MENU MOBILE E BARRA DE PESQUISA =====
@@ -204,4 +255,44 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     }
+});
+
+document.addEventListener("DOMContentLoaded", function () {
+  const LIMITE_CARACTERES = 75; // Altere aqui o limite máximo de caracteres
+
+  document.querySelectorAll(".news-card-content h4").forEach((h4) => {
+    const textoCompleto = h4.textContent.trim();
+
+    if (textoCompleto.length > LIMITE_CARACTERES) {
+      // Corta no último espaço antes do limite para não partir nenhuma palavra ao meio
+      let textoCortado = textoCompleto.slice(0, LIMITE_CARACTERES);
+      const ultimoEspaco = textoCortado.lastIndexOf(" ");
+      if (ultimoEspaco > 0) {
+        textoCortado = textoCortado.slice(0, ultimoEspaco);
+      }
+
+      const overlay = h4.closest(".news-card-overlay");
+      let expandido = false;
+
+      const renderizar = () => {
+        if (!expandido) {
+          h4.innerHTML = `${textoCortado}... <span class="news-ler-mais" role="button" tabindex="0">Ler mais</span>`;
+          if (overlay) overlay.classList.remove("expandido");
+        } else {
+          h4.innerHTML = `${textoCompleto} <span class="news-ler-mais" role="button" tabindex="0">Ler menos</span>`;
+          if (overlay) overlay.classList.add("expandido");
+        }
+
+        const btn = h4.querySelector(".news-ler-mais");
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          e.stopPropagation(); // Evita disparar clique do card ou arraste do carrossel
+          expandido = !expandido;
+          renderizar();
+        });
+      };
+
+      renderizar();
+    }
+  });
 });

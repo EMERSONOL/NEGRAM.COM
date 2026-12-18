@@ -85,9 +85,132 @@ const popupData = {
         title: "Programa Políticas da Cor na Educação Brasileira (2003-2006)",
         imageUrl: "assets/img/projetos/politicas.jpg",
         description: "Integrantes: Renato Emerson Nascimento dos Santos - Coordenador / Pablo Gentili / Andreia Carvalho / Fabiola do Nascimento Camilo / Rachel Cabral / Allyne Andrade / Andreia Gomes da Cruz / Aline Pedreira Bustorff / Carlos Recci Costa / Deyse Sant'Anna dos Santos Silva / Helen Barcellos da Silva Martins / Luanna Mendes Barreto / Mauro Henrique de Medeiros.\n\nFinanciador(es): Fundação Ford - Auxílio financeiro.\n\nO Programa Políticas da Cor na Educação Brasileira (PPCOR) foi criado em 2001 pelo Laboratório de Políticas Públicas (LPP). Sua primeira iniciativa foi o Concurso Cor no Ensino Superior, resultado da parceria com a Fundação Ford, que permitiu o apoio e acompanhamento de 27 projetos destinados a promover e ampliar as possibilidades de acesso e permanência de estudantes negros/as no ensino universitário. Configurado como uma rede de iniciativas destinadas à ampliação das oportunidades de acesso e/ou permanência de afro-brasileiros no ensino superior, o Programa tem se concentrado na avaliação, monitoramento, divulgação e documentação de uma pluralidade de projetos pioneiros no desenvolvimento de ações afirmativas no campo universitário. Desde 2004, o Programa vem se concentrando em 3 frentes de trabalho: monitoramento e análise das experiências de cotas e ações afirmativas para as populações negras no ensino superior no Brasil; constituição de uma rede de experts universitários vinculados política e academicamente com o tema; promoção de atividades de formação sobre o tema para gestores e responsáveis jurídicos de universidades públicas no Brasil..."
-    }
+    },
     // Adicione outros eventos aqui...
+
+    // --- LIVROS (Aba Biblioteca) ---
+    "Livro1": {
+        title: "TERRITÓRIOS NEGROS: Patrimônio e Educação na Pequena África",
+        imageUrl: "assets/img/biblioteca/Capa/Miolo_Territorios Negros Patrimonio.jpg",
+        description: "Publicação vinculada ao projeto Territórios Negros, voltada à valorização e difusão do patrimônio histórico e cultural da Pequena África, na Zona Portuária do Rio de Janeiro. Reúne reflexões de pesquisadores e agentes culturais sobre relações étnico-raciais, memória negra, patrimonialização e educação."
+    },
+    "Livro2": {
+        title: "Diversidade, Espaço e Relações Étnico-Raciais - O Negro na Geografia do Brasil",
+        imageUrl: "assets/img/biblioteca/Capa/Diversidade, espaço e relações étnico-raciais - o negro na geografia do Brasil.jpg",
+        description: "Organizada por Renato Emerson dos Santos, a coletânea reúne estudos fundamentais sobre a dimensão espacial das relações raciais no Brasil, articulando Geografia, território, movimentos negros, políticas afirmativas e ensino."
+    },
+    "Livro3": {
+        title: "Questões Urbanas e Racismo",
+        imageUrl: "assets/img/biblioteca/Capa/Questões Urbanas e  Racismo.jpg",
+        description: "Obra que analisa como o racismo estrutura a produção do espaço urbano brasileiro, abordando segregação socioespacial, desigualdades no acesso à infraestrutura e à moradia, e os repertórios de resistência negra nas cidades."
+    },
+    "Livro4": {
+        title: "Movimentos Sociais e Geografia: Sobre a(s) espacialidade(s) da ação social",
+        imageUrl: "assets/img/biblioteca/Capa/Movimentos sociais e geografia.jpeg",
+        description: "Este livro faz um apanhado e propostas de formas de análise dos movimentos sociais e da ação coletiva a partir de raciocínios centrados no espaço. O livro busca ajudar a compreender as diversas lutas por espaço, como, por exemplo, o que leva um movimento como o MST a transformar um ato local (uma ocupação de fazenda) num fato nacional, que é uma manipulação escalar da ação política, ou, uma política de escalas do movimento social. Adicionalmente, traz um ensaio de interpretação espacial do movimento Pré-Vestibular para Negros e Carentes, o que aproxima da discussão sobre a luta antirracismo e faz o material ser também de interesse do campo da Educação."
+    },
+    "Livro5": {
+        title: "Revisitando os repertórios espaciais de ação na luta antirracismo: o caso da Pequena África no Rio de Janeiro",
+        imageUrl: "assets/img/biblioteca/Capa/Quem planeja o território.png",
+        description: "Capítulo de autoria de Renato Emerson dos Santos (p. 19-45) que analisa as estratégias territoriais, simbólicas e políticas mobilizadas por coletivos e movimentos negros na disputa pelo significado e pelo direito à cidade na Pequena África."
+    },
+    "Livro6": {
+        title: "Repertórios espaciais de ação na luta antirracismo: o caso da Pequena África no Rio de Janeiro",
+        imageUrl: "assets/img/biblioteca/Capa/livro_cartografias_conflito.jpg",
+        description: "Em 'Repertórios espaciais de ação na luta antirracismo: o caso da Pequena África no Rio de Janeiro', o geógrafo Renato Emerson dos Santos analisa como movimentos sociais, coletivos culturais e moradores da Zona Portuária do Rio de Janeiro utilizam o espaço urbano como instrumento de resistência contra o racismo e o apagamento histórico. Diante de grandes projetos de reestruturação urbana — como o Porto Maravilha —, que ameaçam gentrificar a região e silenciar sua herança africana, o autor demonstra que o território não é apenas um palco passivo, mas um objeto central de disputa política. Por meio de práticas cotidianas, religiosas e culturais — como rodas de samba na Pedra do Sal, lavagens no Cais do Valongo, cortejos e circuitos de memória —, esses grupos criam 'repertórios espaciais' que reivindicam o direito à cidade, disputam a narrativa oficial sobre o patrimônio e inscrevem novas 'geo-grafias' negras no centro urbano."
+    },
+    "Livro7": {
+        title: "Acoes Afirmativas - Politicas Publicas Contra As Desigualdades Raciais",
+        imageUrl: "assets/img/biblioteca/Capa/Ações Afirmativas.jpeg",
+        description: "Em 'Ações afirmativas: políticas públicas contra as desigualdades raciais (2003)' é uma coletânea organizada no Brasil que reúne debates jurídicos, históricos e teóricos sobre políticas de reparação e inclusão racial. Na prática, o tema engloba tanto a obra quanto o próprio desenho de políticas públicas voltadas a reduzir assimetrias históricas em educação, trabalho, saúde e participação institucional."
+    }, 
+    // Adicione outros Livros aqui...
+
+    // --- ARTIGOS / CAPÍTULOS (Aba Biblioteca) ---
+    "Artigo1": {
+        title: "Título completo do Artigo ou Capítulo 1",
+        imageUrl: "assets/img/biblioteca/Capa/CAPA_PADRAO.jpg",
+        description: "Autores, revista/livro, ano, resumo e link de acesso do Artigo 1."
+    },
+    "Artigo2": {
+        title: "Título completo do Artigo ou Capítulo 2",
+        imageUrl: "assets/img/biblioteca/Capa/CAPA_PADRAO.jpg",
+        description: "Autores, revista/livro, ano, resumo e link de acesso do Artigo 2."
+    },
+    "Artigo3": {
+        title: "Título completo do Artigo ou Capítulo 3",
+        imageUrl: "assets/img/biblioteca/Capa/CAPA_PADRAO.jpg",
+        description: "Autores, revista/livro, ano, resumo e link de acesso do Artigo 3."
+    },
+    "Artigo4": {
+        title: "Título completo do Artigo ou Capítulo 4",
+        imageUrl: "assets/img/biblioteca/Capa/CAPA_PADRAO.jpg",
+        description: "Autores, revista/livro, ano, resumo e link de acesso do Artigo 4."
+    },
+    "Artigo5": {
+        title: "Título completo do Artigo ou Capítulo 5",
+        imageUrl: "assets/img/biblioteca/Capa/CAPA_PADRAO.jpg",
+        description: "Autores, revista/livro, ano, resumo e link de acesso do Artigo 5."
+    },
+    // Adicione outros Artigos aqui...
+
+    // --- TESES E DISSERTAÇÕES (Aba Biblioteca) ---
+    "Tese1": {
+        title: "Título completo da Tese ou Dissertação 1",
+        imageUrl: "assets/img/biblioteca/Capa/CAPA_PADRAO.jpg",
+        description: "Autor(a), programa de pós-graduação, instituição, ano, resumo e link de acesso."
+    },
+    "Tese2": {
+        title: "Título completo da Tese ou Dissertação 2",
+        imageUrl: "assets/img/biblioteca/Capa/CAPA_PADRAO.jpg",
+        description: "Autor(a), programa de pós-graduação, instituição, ano, resumo e link de acesso."
+    },
+    "Tese3": {
+        title: "Título completo da Tese ou Dissertação 3",
+        imageUrl: "assets/img/biblioteca/Capa/CAPA_PADRAO.jpg",
+        description: "Autor(a), programa de pós-graduação, instituição, ano, resumo e link de acesso."
+    },
+    "Tese4": {
+        title: "Título completo da Tese ou Dissertação 4",
+        imageUrl: "assets/img/biblioteca/Capa/CAPA_PADRAO.jpg",
+        description: "Autor(a), programa de pós-graduação, instituição, ano, resumo e link de acesso."
+    },
+    "Tese5": {
+        title: "Título completo da Tese ou Dissertação 5",
+        imageUrl: "assets/img/biblioteca/Capa/CAPA_PADRAO.jpg",
+        description: "Autor(a), programa de pós-graduação, instituição, ano, resumo e link de acesso."
+    },
+    // Adicione outros Teses e Dissertações aqui...
+
+    // --- REVISTAS CIENTÍFICAS (Aba Biblioteca) ---
+    "Revista1": {
+        title: "Título completo da Revista Científica 1",
+        imageUrl: "assets/img/biblioteca/Capa/CAPA_PADRAO.jpg",
+        description: "Organizadores, volume/número, ano, resumo do dossiê e link de acesso."
+    },
+    "Revista2": {
+        title: "Título completo da Revista Científica 2",
+        imageUrl: "assets/img/biblioteca/Capa/CAPA_PADRAO.jpg",
+        description: "Organizadores, volume/número, ano, resumo do dossiê e link de acesso."
+    },
+    "Revista3": {
+        title: "Título completo da Revista Científica 3",
+        imageUrl: "assets/img/biblioteca/Capa/CAPA_PADRAO.jpg",
+        description: "Organizadores, volume/número, ano, resumo do dossiê e link de acesso."
+    },
+    "Revista4": {
+        title: "Título completo da Revista Científica 4",
+        imageUrl: "assets/img/biblioteca/Capa/CAPA_PADRAO.jpg",
+        description: "Organizadores, volume/número, ano, resumo do dossiê e link de acesso."
+    },
+    "Revista5": {
+        title: "Título completo da Revista Científica 5",
+        imageUrl: "assets/img/biblioteca/Capa/CAPA_PADRAO.jpg",
+        description: "Organizadores, volume/número, ano, resumo do dossiê e link de acesso."
+    }
+    // Adicione outros Revista aqui...
 };
+
 
 
 function openPopup(key) {
@@ -120,3 +243,5 @@ document.addEventListener("DOMContentLoaded", () => {
     if (e.key === "Escape") closePopup();
   });
 });
+
+
