@@ -72,7 +72,7 @@
     overflow: hidden;
     background-color: #a8a099;
     /* Adicionando margens para seguir o fluxo da sua página */
-    margin: 20px auto; 
+    margin:0 auto  20px auto; 
 }
 
 .hero-slide {
@@ -211,6 +211,13 @@
     padding-bottom: 50px;
 }
 
+.stories-section .stories-container-minimo {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 48px;
+    margin: 0 auto;
+}
+
 .storiesSwiper {
     width: 100%;
     padding: 20px 0 50px 0;
@@ -292,4 +299,166 @@
 
 .news-card-content h4 {
     font-size: 12px; /* Altere este valor (ex: 20px, 1.2rem, etc.) para o tamanho desejado */
+}
+
+@media (max-width: 768px) {
+    .stories-section .stories-container-minimo {
+        padding: 0 16px;
+    }
+}
+
+/* ==================================================
+   Estilos para o Carrossel de Livros (Biblioteca)
+   ================================================== */
+.books-carousel-wrapper {
+  position: relative;
+  width: 100%;
+  padding: 0;
+}
+
+.booksSwiper {
+  width: 100%;
+  padding: 20px 6px 55px 6px;
+}
+
+.booksSwiper .swiper-wrapper {
+  align-items: stretch;
+}
+
+.swiper-slide.book-slide {
+  width: auto;
+  height: auto;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 6px;
+  text-align: center;
+  transition: transform 0.25s ease;
+}
+
+.swiper-slide.book-slide:hover {
+  transform: translateY(-5px);
+}
+
+.book-slide-cover {
+  width: 100%;
+  height: 250px;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+  cursor: pointer;
+}
+
+.book-slide-cover img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+  transition: transform 0.3s ease;
+}
+
+.book-slide-cover:hover img {
+  transform: scale(1.03);
+}
+
+.book-slide-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-grow: 1;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.book-slide-body h4 {
+  margin: 0 0 8px 0;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  color: #f6f3f2;
+  font-weight: 700;
+  text-align: center;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.book-slide-body .meta {
+  margin: 0 0 12px 0;
+  font-size: 0.8rem;
+  color: #f6f3f2;
+  opacity: 0.9;
+  text-align: center;
+}
+
+.book-slide-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* Centraliza BAIXAR e SAIBA MAIS no meio */
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  margin-top: auto; /* Mantém a base de todos os botões alinhada */
+  padding-top: 8px;
+}
+
+.book-slide-actions .btn {
+  font-size: 0.75rem;
+  padding: 0.5rem 0.85rem;
+  border-radius: 10px;
+}
+
+.book-slide-actions .btn.ghost {
+  color: #f6f3f2;
+  border: 1px solid #f6f3f2;
+  background: rgba(108, 19, 5, 0.25);
+}
+
+.book-slide-actions .btn.ghost:hover {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+}
+
+/* Setas afastadas para as laterais, alinhadas ao centro das capas */
+.books-btn {
+  color: var(--brand) !important;
+  background: rgba(255, 255, 255, 0.95);
+  width: 42px !important;
+  height: 42px !important;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  top: 155px !important;
+  margin-top: 0 !important;
+  transform: translateY(-50%);
+}
+
+.books-prev {
+  left: 4px !important;
+}
+
+.books-next {
+  right: 4px !important;
+}
+
+.books-btn::after {
+  font-size: 16px !important;
+  font-weight: bold;
+}
+
+@media (max-width: 768px) {
+  .books-carousel-wrapper {
+    padding: 0 44px;
+  }
+
+  .books-btn {
+    width: 36px !important;
+    height: 36px !important;
+  }
 }

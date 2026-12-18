@@ -198,6 +198,20 @@ main.container { padding-top: 100px; }
   position: relative; padding: 60px 0; background-image: url('assets/img/fundo.jpg'); 
   background-size: cover; background-position: center; background-attachment: fixed; 
 }
+
+.research-lines-section .research-container-minimo {
+  width: 100%;
+  max-width: 100%;
+  padding: 0 48px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .research-lines-section .research-container-minimo {
+    padding: 0 16px;
+  }
+}
+
 .research-lines-section h2 { color: var(--brand-dark); margin-bottom: 40px; }
 .research-lines-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; align-items: center; justify-content: center; min-height: 300px; }
 
@@ -213,6 +227,20 @@ main.container { padding-top: 100px; }
    9. NOTÍCIAS (Destaques)
    ================================================== */
 .news-section { padding: 40px 0; }
+
+.news-section .news-container-minimo {
+  width: 100%;
+  max-width: 100%;
+  padding: 0 48px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .news-section .news-container-minimo {
+    padding: 0 16px;
+  }
+}
+
 .news-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid var(--line); padding-bottom: 15px; margin-bottom: 25px; }
 .news-header h2 { font-size: 1.5rem; letter-spacing: 2px; text-transform: uppercase; color: var(--ink); margin: 0; position: relative; padding-bottom: 15px; }
 .news-header h2::after { content: ''; position: absolute; bottom: -1px; left: 0; width: 70px; height: 4px; background-color: var(--brand); }
@@ -289,46 +317,218 @@ main.container { padding-top: 100px; }
 @media (max-width: 480px) { .team-card { flex-basis: 100%; } }
 
 /* ==================================================
-   12. FOOTER (Regras unificadas)
+   12. FOOTER (Alinhado e Uniforme)
    ================================================== */
-.site-footer { 
-  margin-top: 34px; padding: 50px 0 30px; position: relative; text-align: center;
-  background-image: url('assets/img/Rodape.jpg'); background-size: cover; background-position: center; color: var(--text-light); 
+.site-footer {
+  margin-top: 50px;
+  padding: 50px 0 25px;
+  position: relative;
+  background-image: url('assets/img/Rodape.jpg');
+  background-size: cover;
+  background-position: center;
+  color: var(--text-light);
 }
-.site-footer::before { content: ''; position: absolute; inset: 0; background-color: var(--brand-dark) !important; opacity: 0.7 !important; }
 
-.footer-inner { position: relative; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 30px; align-items: flex-start; text-align: left; }
-.footer-col-left { display: flex; flex-direction: column; align-items: center; text-align: center; }
-.footer-logo-circ { height: 120px; width: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 15px; }
-.footer-col-left p { font-size: 0.9rem; line-height: 1.4; }
+.site-footer::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: var(--brand-dark) !important;
+  opacity: 0.78 !important;
+}
 
-.footer-col-center { display: flex; flex-direction: column; align-items: center; gap: 20px; }
-.footer-socials { display: flex; gap: 20px; }
-.footer-socials img { height: 30px; }
-.footer-contact { text-align: left; width: 100%; max-width: 350px; font-size: 0.8rem; line-height: 1.5; }
-.footer-contact strong { letter-spacing: 1px; }
-.footer-logos-inst { display: flex; justify-content: center; align-items: center; gap: 20px; width: 100%; margin-top: 10px; }
+.site-footer .container {
+  position: relative;
+  z-index: 1;
+}
 
-.footer-col-right { display: flex; justify-content: center; align-items: flex-start; }
-.apoios-container { text-align: left; }
-.footer-title-apoio { margin: 0 0 15px 0; font-size: 0.9rem; font-weight: bold; color: var(--text-light); }
-.footer-logos-apoio { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px 30px; align-items: center; }
+.footer-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
 
-/* Configuração base de todas as logos do rodapé */
-.footer-logos-inst img, .footer-logos-apoio img { height: auto; width: 90px; max-width: 100%; filter: brightness(0) invert(1); }
+/* --- Coluna Esquerda --- */
+.footer-col-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+}
 
-/* Tamanho específico UFRJ e IPPUR */
-.footer-logos-inst a:nth-child(1) img { width: 140px; }
-.footer-logos-inst a:nth-child(2) img { width: 140px; }
+.footer-logo-circ {
+  height: 115px;
+  width: 115px;
+  border-radius: 50%;
+  object-fit: cover;
+}
 
-.footer-copyright { position: relative; margin-top: 50px; font-size: 0.85rem; opacity: 0.8; text-align: center; width: 100%; display: block; }
+.footer-col-left p {
+  margin: 0;
+  max-width: 260px;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
 
+/* --- Coluna Central --- */
+.footer-col-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+}
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+
+.footer-socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.footer-socials a:hover {
+  transform: translateY(-2px);
+  opacity: 0.85;
+}
+
+.footer-socials img {
+  height: 28px;
+  width: auto;
+  display: block;
+}
+
+.footer-contact {
+  width: 100%;
+  max-width: 360px;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  text-align: center;
+}
+
+.footer-contact strong {
+  display: block;
+  margin-bottom: 4px;
+  letter-spacing: 1px;
+  font-size: 0.85rem;
+}
+
+.footer-contact p {
+  margin: 0;
+}
+
+.footer-logos-inst {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  margin-top: 4px;
+}
+
+.footer-logos-inst a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Altura uniforme para UFRJ, IPPUR e ETTERN */
+.footer-logos-inst img {
+  height: 36px;
+  width: auto;
+  max-width: 115px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+/* --- Coluna Direita (Apoios) --- */
+.footer-col-right {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.apoios-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  max-width: 260px;
+}
+
+.footer-title-apoio {
+  margin: 0 0 18px 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--text-light);
+}
+
+.footer-logos-apoio {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px 24px;
+  align-items: center;
+  justify-items: center;
+  width: 100%;
+}
+
+.footer-logos-apoio a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Centraliza a 3ª logo (CAPES) na linha de baixo */
+.footer-logos-apoio a.apoio-wide {
+  grid-column: 1 / -1;
+}
+
+/* Altura uniforme para CNPq, FAPERJ e CAPES */
+.footer-logos-apoio img {
+  height: 36px;
+  width: auto;
+  max-width: 115px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+/* --- Linha de Copyright --- */
+.footer-copyright {
+  margin: 35px 0 0 0;
+  padding-top: 18px;
+  border-top: 1px solid rgba(246, 243, 242, 0.22);
+  font-size: 0.85rem;
+  opacity: 0.9;
+  text-align: center;
+  width: 100%;
+}
+
+/* --- Responsividade Mobile / Tablet --- */
 @media (max-width: 900px) {
-  .footer-inner { grid-template-columns: 1fr; text-align: center; }
-  .footer-col-left, .footer-col-center, .footer-col-right { align-items: center; }
-  .footer-logos-apoio { justify-items: center; }
-  .footer-contact { text-align: center; }
-  .apoios-container { text-align: center; }
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    text-align: center;
+  }
+
+  .footer-logos-inst {
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .footer-logos-inst img {
+    height: 38px;
+  }
 }
 
 
@@ -394,4 +594,79 @@ main.container { padding-top: 100px; }
 .creditos-midia a:hover {
     text-decoration: underline;
     color: var(--brand); /* Usa a cor de destaque do seu tema */
+}
+
+.about-section .container-minimo {
+  width: 100%;
+  max-width: 100%;
+  padding: 0 48px; /* Mesma borda lateral mínima de 16px do carrossel */
+  margin: 0 auto;
+}
+
+/* ==================================================
+   LARGURA MÍNIMA (48px) - PROJETOS E EIXOS NEGRAM
+   ================================================== */
+.projects-section .projects-container-minimo,
+.eixos-section .eixos-container-minimo {
+  width: 100%;
+  max-width: 100%;
+  padding: 0 48px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .projects-section .projects-container-minimo,
+  .eixos-section .eixos-container-minimo {
+    padding: 0 16px;
+  }
+}
+
+/* ==================================================
+   LARGURA MÍNIMA (48px) - BIBLIOTECA
+   ================================================== */
+.biblioteca-container-minimo {
+  width: 100%;
+  max-width: 100%;
+  padding: 0 48px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .biblioteca-container-minimo {
+    padding: 0 16px;
+  }
+}
+
+/* ==================================================
+   JUSTIFICAR E LER MAIS SUTIL NOS TÍTULOS (H4) DOS CARDS
+   ================================================== */
+.news-card-content h4 {
+  text-align: justify;
+  hyphens: auto;
+  margin: 10px 0 0 0;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.news-card-overlay.expandido {
+  justify-content: flex-end;
+  overflow-y: auto;
+}
+
+/* Estilo sutil em texto corrido (sem caixa/fundo) */
+.news-ler-mais {
+  color: #8b1a00; /* Tom terracota claro que destaca com suavidade sobre o fundo escuro do card */
+  background: none;
+  padding: 0;
+  font-weight: 700;
+  cursor: pointer;
+  margin-left: 5px;
+  white-space: nowrap;
+  display: inline;
+  transition: color 0.2s ease, opacity 0.2s ease;
+}
+
+.news-ler-mais:hover {
+  color: #ffffff;
+  text-decoration: underline;
 }
